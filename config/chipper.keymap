@@ -146,6 +146,22 @@
 
     combos {
         compatible = "zmk,combos";
+        // Camada de sistema com uma mão (do projeto original)
+        combo_sys_left {
+            key-positions = <1 27>;
+            bindings = <&sl SYS>;
+            layers = <MAC WIN>;
+            timeout-ms = <50>;
+            require-prior-idle-ms = <125>;
+        };
+        // Camada de sistema com uma mão (do projeto original)
+        combo_sys_right {
+            key-positions = <10 32>;
+            bindings = <&sl SYS>;
+            layers = <MAC WIN>;
+            timeout-ms = <50>;
+            require-prior-idle-ms = <125>;
+        };
         bspc_hj {
             key-positions = <18 19>;
             bindings = <&kp BSPC>;
